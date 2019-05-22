@@ -84,3 +84,22 @@ Welcome to Angular Roadmap!
   - [ ] [Complex animation sequences](https://angular.io/guide/complex-animation-sequences)
   - [ ] [Reusable animations](https://angular.io/guide/reusable-animations)
   - [ ] [Route transition animations](https://angular.io/guide/route-animations)
+
+***
+
+CLI COMMANDS
+- [ ] [Overview](https://angular.io/cli)
+- [ ] [ng add](https://angular.io/cli/add)
+- [ ] [ng build](https://angular.io/cli/build)
+- [ ] [ng config](https://angular.io/cli/config)
+- [ ] [ng e2e](https://angular.io/cli/e2e)
+- [ ] [ng generate](https://angular.io/cli/generate)
+- [ ] [ng help](https://angular.io/cli/help)
+- [ ] [ng lint](https://angular.io/cli/lint)
+- [ ] [ng new](https://angular.io/cli/new)
+- [ ] [ng run](https://angular.io/cli/run)
+- [ ] [ng serve](https://angular.io/cli/serve)
+- [ ] [ng test](https://angular.io/cli/test)
+- [ ] [ng update](https://angular.io/cli/update)
+- [ ] [ng version](https://angular.io/cli/version)
+- [ ] [ng xi18n](https://angular.io/cli/xi18n)
